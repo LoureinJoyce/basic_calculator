@@ -1,0 +1,22 @@
+#calculator {
+    width: 250px;
+    background-color: #e0e0e0;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.display {
+    background-color: #ccc;
+    padding: 10px;
+    margin-bottom: 10px;
+    font-size: 1.2em;
+    text-align: right;
+    border-radius: 5px;
+    height: 40px;
+}
+
+button {
+    width: 100px;
+    margin: 5px 0;
+    font-size: 1.2rem;
+}
